@@ -1,21 +1,127 @@
-# 💫 About Me:
-# Hi there, I'm Hafsa Marwa 👋<br><br>### 💻 Information Technology Student | AI & Data Science Enthusiast<br><br>I'm an Information Technology (IT) student passionate about technology, innovation, and continuous learning. I enjoy exploring emerging technologies, building practical projects, and expanding my knowledge in software development, Artificial Intelligence, and Data Science.<br><br>---<br><br>## 🚀 About Me<br><br>- 🎓 Information Technology (IT) Student<br>- 💻 Learning programming through real-world projects<br>- 📊 Exploring Data Science and data analytics<br>- 🤖 Learning Artificial Intelligence (AI) and Machine Learning<br>- ✨ Exploring Generative AI and Large Language Models (LLMs)<br>- 🧠 Learning about Agentic AI and autonomous AI systems<br>- 🌱 Building my skills in Git, GitHub, and software development<br>- 📚 Passionate about learning, problem-solving, and creating impactful solutions<br><br>---<br><br>## 💻 Programming Languages<br><br>- 🐍 Python<br>- 🔹 C<br>- 🔹 C++<br><br>---<br><br>## 📚 Currently Learning<br><br>- Data Science<br>- Artificial Intelligence (AI)<br>- Machine Learning<br>- Generative AI<br>- Agentic AI<br>- Object-Oriented Programming (OOP)<br>- Git & GitHub<br><br>---<br><br>## 🎯 Goals<br><br>- 🚀 Build impactful AI and Data Science projects<br>- 💡 Develop intelligent applications using Generative AI<br>- 📈 Strengthen my programming and problem-solving skills<br>- 🌍 Contribute to open-source projects<br>- 📚 Continuously learn and grow as an IT professional<br><br>---<br><br>## 📫 Connect With Me<br><br>- 💼 LinkedIn: https://www.linkedin.com/in/YourLinkedInUsername<br>- 💻 GitHub: https://github.com/YourGitHubUsername<br><br>---<br><br>⭐ *"Technology is best learned by building, experimenting, and never stopping the journey of learning."*
+<h1 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+Hafsa;Information+Technology+Student;Aspiring+Data+Scientist+%7C+AI+Enthusiast;Learning+and+Building+Projects" alt="Typing SVG" />
+</h1>
 
+<h3 align="center">🚀 Information Technology Student | Aspiring Data Scientist & AI Enthusiast</h3>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/hafsa-marwa-15580b418) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Hafsa marwa) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hafsamarwa50@gmail.com) 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20views&color=0e75b6&style=flat" />
+  <img src="https://img.shields.io/badge/Status-Fresher-brightgreen?style=flat" />
+  <img src="https://img.shields.io/badge/Focus-AI%20%26%20Data%20Science-blue?style=flat" />
+  <img src="https://img.shields.io/badge/Open%20To-Internships-success?style=flat" />
+</p>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Gitpod](https://img.shields.io/badge/gitpod-f06611.svg?style=for-the-badge&logo=gitpod&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=hafsamarwa50-cmd&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=hafsamarwa50-cmd&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=hafsamarwa50-cmd&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<img align="right" alt="AI coding" width="380" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif"/>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=hafsamarwa50-cmd&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+----
+
+# 👩‍💻 About Me
+- 🧠 Building projects using **Python** and AI technologies
+- 📚 Continuously improving problem-solving and software development skills
+- ☁️ Learning cloud technologies and modern AI tools
+- 📊 Passionate about transforming data into meaningful insights
+- 📫 Reach me at: **hafsamarwa@gmail.com**
+- 📍 India
 
 ---
-[![](https://komarev.com/ghpvc/?username=hafsamarwa50-cmd&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->.             
+## 🤖 AI & LLM Expertise
+
+ai_stack = {
+    "Learning":          ["Python", "Machine Learning", "Deep Learning"],
+    "Exploring":         ["Generative AI", "Agentic AI", "LLMs"],
+    "Libraries":         ["Pandas", "NumPy", "Scikit-learn", "Matplotlib"],
+    "Tools":             ["Git", "GitHub", "VS Code", "Jupyter Notebook"],
+    "Currently Building":["Python Projects", "Data Science Projects"]
+}
+
+---
+
+## 🛠️ Tech Stack
+
+### 🧠 AI / ML / Data Science
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=OpenCV&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+### 🤖 AI Agents & LLMs
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+
+### 🌐 Web & Backend
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+
+### 🗄️ Databases & Cloud
+![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=hafsa&show_icons=true&theme=tokyonight&locale=en" alt="Stats" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=hafsa&show_icons=true&theme=tokyonight&layout=compact" alt="Top Langs" height="180"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hafsa&theme=tokyonight" alt="Streak Stats"/>
+</p>
+
+
+---
+
+## 🚀 Featured Projects
+
+| 🔥 Project | 📝 Description | 🛠️ Tech |
+|---|---|---|
+| **AI Research Agent** | Multi-agent system that autonomously researches, summarizes & reports on any topic | LangGraph, GPT-4o, FAISS |
+| **Predictive Analytics Dashboard** | End-to-end ML pipeline with real-time predictions & interactive BI dashboard | Scikit-learn, Streamlit, Azure |
+| **RAG-Powered Chatbot** | Production RAG chatbot over enterprise documents with hybrid search | LangChain, Pinecone, Django |
+| **CV Object Detection Pipeline** | Real-time object detection & tracking system for industrial use | OpenCV, TensorFlow, YOLO |
+
+---
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hafsa&theme=tokyo-night&hide_border=true" alt="Activity Graph"/>
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/hafsa-marwa-15580b418//" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://www.kaggle.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
+  </a>
+  <a href="mailto:hafsamarwa50@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/hafsamarwa50-cmd" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>"Turning curiosity into code, one project at a time."</i><br/>
+  <b>— Hafsa</b>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+</p>
